@@ -3,6 +3,7 @@
 Plan a tree of folders in a simple window, then create the whole structure with one click.
 
 <!-- Add a screenshot here: drag an image into this editor on GitHub and it adds the link for you -->
+<img width="500" alt="scaffold" src="https://github.com/user-attachments/assets/255afb1e-1a53-47e0-a63e-5cd18d3ccded" />
 
 ## Why
 
